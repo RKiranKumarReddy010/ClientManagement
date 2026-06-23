@@ -1,0 +1,9 @@
+{
+    "host": "localhost",
+    "user": "root",
+    "password": "",
+    "database": "OmniTensors",
+    "port": 3306,
+    "charset": "utf8mb4",
+    "cursorclass": "DictCursor"
+}
